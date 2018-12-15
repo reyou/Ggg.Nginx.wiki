@@ -1,5 +1,28 @@
-default: /etc/nginx/nginx.conf
+### Serving Static Content
 
+First, create the `/data/www` directory and put an `index.html` file with any text content into it and create the `/data/images` directory and place some images in it.
+
+Next, open the configuration file. The default configuration file already includes several examples of the server block, mostly commented out. For now comment out all such blocks and start a new server block:
+
+```
+http {
+    server {
+    location / {
+        root /data/www;
+    }
+
+    location /images/ {
+        root /data;
+    }
+ }
+}
+```
+*** 
+
+default: /etc/nginx/nginx.conf
+```
+$ sudo gedit /etc/nginx/nginx.conf
+```
 ```
 user www-data;
 worker_processes auto;
