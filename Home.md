@@ -1,7 +1,39 @@
 ### How to serve images with nginx
 * https://stackoverflow.com/a/18955629/929902  
 ```
+$ /etc/nginx/sites-enabled# rm default
+$ /etc/nginx/sites-available# echo > images-app
+```
+* create the new server inside the images-app file, I'll assume that the root of the app is inside a folder called /data of course you will map that to your own server structure.
+```
+$ /etc/nginx/sites-available# gedit images-app
+```
+```
+server {
+    server_name localhost;
+    root /data;
+    index index.html;
+    location / {
+        try_files $uri =404;
+    }
+}
+```
+* now we go to sites-enabled and enable this site we created inside sites-available
+```
 $ sudo ln -s /etc/nginx/sites-available/images-app /etc/nginx/sites-enabled/
+```
+* make sure that all the nginx config are correct
+```
+$ sudo nginx -t
+
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+```
+* If nothing is wrong we can go ahead and reload nginx settings
+```
+$ sudo service nginx reload
+$ sudo nginx -s reload 
 ```
 ***
 A signal may also be sent to nginx processes with the help of Unix tools such as the **kill utility**. In this case a signal is sent directly to a process with a given process ID. The process ID of the nginx master process is written, by default, to the nginx.pid in the directory 
