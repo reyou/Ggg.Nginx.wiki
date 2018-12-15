@@ -25,6 +25,7 @@ $ sudo nginx -s reload
 
 default: /etc/nginx/nginx.conf
 ```
+$ cat /etc/nginx/nginx.conf
 $ sudo gedit /etc/nginx/nginx.conf
 ```
 ```
