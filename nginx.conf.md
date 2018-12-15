@@ -14,8 +14,12 @@ http {
     location /images/ {
         root /data;
     }
- }
+  }
 }
+```
+```
+# reloading the configuration file
+$ sudo nginx -s reload 
 ```
 *** 
 
