@@ -1,5 +1,9 @@
 ### How to serve images with nginx
 * https://stackoverflow.com/a/18955629/929902  
+
+```
+root /var/www/html;
+```
 ```
 $ /etc/nginx/sites-enabled# rm default
 $ /etc/nginx/sites-available# echo > images-app
