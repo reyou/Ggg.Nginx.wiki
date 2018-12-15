@@ -1,3 +1,9 @@
+### How to serve images with nginx
+* https://stackoverflow.com/a/18955629/929902  
+```
+$ sudo ln -s /etc/nginx/sites-available/images-app /etc/nginx/sites-enabled/
+```
+***
 A signal may also be sent to nginx processes with the help of Unix tools such as the **kill utility**. In this case a signal is sent directly to a process with a given process ID. The process ID of the nginx master process is written, by default, to the nginx.pid in the directory 
 * /usr/local/nginx/logs or 
 * /var/run. 
