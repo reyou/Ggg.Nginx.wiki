@@ -1,12 +1,37 @@
+A signal may also be sent to nginx processes with the help of Unix tools such as the **kill utility**. In this case a signal is sent directly to a process with a given process ID. The process ID of the nginx master process is written, by default, to the nginx.pid in the directory 
+* /usr/local/nginx/logs or 
+* /var/run. 
+
+For example, if the master process ID is 1628, to send the QUIT signal resulting in nginx’s graceful shutdown, execute:
+```
+$ kill -s QUIT 1628
+```
+For getting the list of all running nginx processes, the ps utility may be used, for example, in the following way:
+
+```
+$ sudo ps -ax | grep nginx
+
+12009 ?        Ss     0:00 nginx: master process nginx
+12010 ?        S      0:00 nginx: worker process
+12011 ?        S      0:00 nginx: worker process
+12012 ?        S      0:00 nginx: worker process
+12013 ?        S      0:00 nginx: worker process
+12107 pts/0    R+     0:00 grep --color=auto nginx
+```
+***
 To start nginx, run the executable file. Once nginx is started, it can be controlled by invoking the executable with the -s parameter. Use the following syntax:
 ```
 $ sudo nginx 
+
 # fast shutdown
 $ sudo nginx -s stop 
+
 # graceful shutdown 
 $ sudo nginx -s quit 
+
 # reloading the configuration file
 $ sudo nginx -s reload 
+
 # reopening the log files
 $ sudo nginx -s reopen 
 ```
