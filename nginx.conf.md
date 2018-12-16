@@ -71,7 +71,9 @@ $ sudo nginx -s reload
 ```
 *** 
 
-default: /etc/nginx/nginx.conf
+### default: /etc/nginx/nginx.conf
+* https://docs.nginx.com/nginx/admin-guide/basic-functionality/managing-configuration-files/  
+
 ```
 $ cat /etc/nginx/nginx.conf
 $ sudo gedit /etc/nginx/nginx.conf
