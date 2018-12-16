@@ -9,6 +9,12 @@ http://nginx.org/en/linux_packages.html#mainline
 For Ubuntu replace codename with Ubuntu distribution codename, and append the following to the end of the `/etc/apt/sources.list` file:
 ```
 $ lsb_release -a
+
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 18.04.1 LTS
+Release:        18.04
+Codename:       bionic
 ```
 #### Template
 ```
