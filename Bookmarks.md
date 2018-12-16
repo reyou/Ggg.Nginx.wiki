@@ -1,3 +1,6 @@
+* Title:	openresty/lua-resty-redis: Lua redis client driver for the ngx_lua based on the cosocket API
+  * Url:	https://github.com/openresty/lua-resty-redis
+
 * Title:	How do I make web service calls within nginx? - Stack Overflow
   * Url:	https://stackoverflow.com/questions/32778839/how-do-i-make-web-service-calls-within-nginx
 
