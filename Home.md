@@ -1,3 +1,8 @@
+### Logging Settings
+```
+access_log /var/log/nginx/access.log;
+error_log /var/log/nginx/error.log;
+```
 ### How to serve images with nginx
 * https://stackoverflow.com/a/18955629/929902  
 
