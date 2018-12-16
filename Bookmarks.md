@@ -1,3 +1,6 @@
+* Title:	nginx: Linux packages
+  * Url:	http://nginx.org/en/linux_packages.html#mainline
+
 * Title:	Introduction to the NGINX JavaScript Module | NGINX
   * Url:	https://www.nginx.com/blog/introduction-nginscript/
 
