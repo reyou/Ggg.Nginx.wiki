@@ -1,3 +1,40 @@
+### fastcgi_pass
+* https://en.wikipedia.org/wiki/FastCGI
+* https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx
+
+This will set up a server that will route all requests except for requests for static images to the proxied server operating on localhost:9000 through the FastCGI protocol.
+
+```
+server {
+    location / {
+        fastcgi_pass  localhost:9000;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_param QUERY_STRING    $query_string;
+    }
+
+    location ~ \.(gif|jpg|png)$ {
+        root /data/images;
+    }
+}
+```
+### proxy_pass
+* https://www.liaohuqiu.net/posts/nginx-proxy-pass/
+
+```
+server {
+    listen 8080;
+    root /data/up1;
+
+     location / {
+        proxy_pass https://www.example.com;
+      }
+
+    location ~ \.(gif|jpg|png)$ {
+    root /data/images;
+    }
+}
+```
+
 ### Serving Static Content
 
 First, create the `/data/www` directory and put an `index.html` file with any text content into it and create the `/data/images` directory and place some images in it.
