@@ -1,3 +1,24 @@
+### log_format 
+* https://docs.nginx.com/nginx/admin-guide/load-balancer/using-proxy-protocol/#logging-the-original-ip-address
+
+```
+http {
+   #...
+   log_format combined '$proxy_protocol_addr - $remote_user [$time_local] '
+                       '"$request" $status $body_bytes_sent '
+                       '"$http_referer" "$http_user_agent"';
+}
+```
+```
+stream {
+    #...
+    log_format basic '$proxy_protocol_addr - $remote_user [$time_local] '
+                     '$protocol $status $bytes_sent $bytes_received '
+                     '$session_time';
+}
+
+```
+
 ### Feature-Specific Configuration Files
 * https://docs.nginx.com/nginx/admin-guide/basic-functionality/managing-configuration-files/
 
