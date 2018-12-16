@@ -4,9 +4,28 @@
 
 * Install the prebuilt package.
 
+http://nginx.org/en/linux_packages.html#mainline
+
+For Ubuntu replace codename with Ubuntu distribution codename, and append the following to the end of the `/etc/apt/sources.list` file:
+```
+$ lsb_release -a
+```
+#### Template
+```
+deb http://nginx.org/packages/mainline/ubuntu/ codename nginx
+deb-src http://nginx.org/packages/mainline/ubuntu/ codename nginx
+```
+#### Example
+```
+deb http://nginx.org/packages/mainline/ubuntu/ bionic nginx
+deb-src http://nginx.org/packages/mainline/ubuntu/ bionic nginx
+```
+
 For Ubuntu and Debian systems:
 ```
 $ sudo apt-get update
+$ cd /home/ggguser/Downloads
+$ sudo apt-key add nginx_signing.key
 $ sudo apt-get install nginx-module-njs
 ```
 * Enable the module by including a load_module directive for it in the top‑level ("main") context of the nginx.conf configuration file (not in the http or stream context). This example loads the nginScript modules for both HTTP and TCP/UDP traffic.
