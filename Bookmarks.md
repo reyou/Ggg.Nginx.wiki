@@ -1,3 +1,6 @@
+* Title:	Using Subrequests with the NGINX JavaScript Module to Batch API Requests
+  * Url:	https://www.nginx.com/blog/batching-api-requests-nginx-plus-javascript-module/
+
 * Title:	njs scripting language
   * Url:	http://nginx.org/en/docs/njs/
 
