@@ -1,3 +1,6 @@
+* Title:	Introduction to the NGINX JavaScript Module | NGINX
+  * Url:	https://www.nginx.com/blog/introduction-nginscript/
+
 * Title:	Using Subrequests with the NGINX JavaScript Module to Batch API Requests
   * Url:	https://www.nginx.com/blog/batching-api-requests-nginx-plus-javascript-module/
 
