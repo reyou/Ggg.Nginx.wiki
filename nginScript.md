@@ -1,3 +1,24 @@
+### Loading nginScript for Open Source NGINX
+* Title:	Introduction to the NGINX JavaScript Module | NGINX
+  * Url:	https://www.nginx.com/blog/introduction-nginscript/#nginscript-oss-load
+
+* Install the prebuilt package.
+
+For Ubuntu and Debian systems:
+```
+$ sudo apt-get update
+$ sudo apt-get install nginx-module-njs
+```
+* Enable the module by including a load_module directive for it in the top‑level ("main") context of the nginx.conf configuration file (not in the http or stream context). This example loads the nginScript modules for both HTTP and TCP/UDP traffic.
+```
+load_module modules/ngx_http_js_module.so;
+load_module modules/ngx_stream_js_module.so;
+```
+
+
+* Title:	njs scripting language
+  * Url:	http://nginx.org/en/docs/njs/
+
 ### The NGINX JavaScript Module Is Not Node.js
 nginScript **does not aim to turn** NGINX or NGINX Plus into an **application server**. In simple terms, the use cases for nginScript are **akin to middleware**, as the **code execution happens between the client and the content**. 
 Technically speaking, while Node.js shares two things with the combination of nginScript and NGINX or NGINX Plus – an event‑driven architecture and the JavaScript programming language – the **similarities end there**.
