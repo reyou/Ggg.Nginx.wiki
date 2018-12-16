@@ -1,3 +1,14 @@
+### Feature-Specific Configuration Files
+* https://docs.nginx.com/nginx/admin-guide/basic-functionality/managing-configuration-files/
+
+To make the configuration easier to maintain, we recommend that you split it into a set of feature‑specific files stored in the `/etc/nginx/conf.d` directory and use the include directive in the main `nginx.conf` file to reference the contents of the feature‑specific files.
+
+```
+include conf.d/http;
+include conf.d/stream;
+include conf.d/exchange-enhanced;
+```
+
 ### fastcgi_pass
 * https://en.wikipedia.org/wiki/FastCGI
 * https://www.digitalocean.com/community/tutorials/understanding-and-implementing-fastcgi-proxying-in-nginx
