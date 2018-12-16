@@ -16,6 +16,10 @@ Description:    Ubuntu 18.04.1 LTS
 Release:        18.04
 Codename:       bionic
 
+$ uname -a
+
+Linux ggguser-VirtualBox 4.15.0-42-generic #45-Ubuntu SMP 
+Thu Nov 15 19:32:57 UTC 2018 x86_64 x86_64 x86_64 GNU/Linux
 ```
 #### Template
 ```
