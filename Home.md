@@ -6,6 +6,7 @@
 
 ```
 $ apt-cache search nginx | grep ^nginx | awk ' { print $1 } '
+$ dpkg -l  | awk ' { print $2 } '  | grep ^nginx
 ```
 ```
 $ sudo apt-get --purge autoremove nginx*
