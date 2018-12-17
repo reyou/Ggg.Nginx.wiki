@@ -38,6 +38,7 @@ $ sudo apt-get update
 $ cd /home/ggguser/Downloads
 $ sudo apt-key add nginx_signing.key
 $ sudo apt-get install nginx-module-njs
+$ sudo apt-get install nginx 
 ```
 * Enable the module by including a load_module directive for it in the top‑level ("main") context of the nginx.conf configuration file (not in the http or stream context). This example loads the nginScript modules for both HTTP and TCP/UDP traffic.
 ```
