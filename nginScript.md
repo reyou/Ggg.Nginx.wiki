@@ -61,6 +61,19 @@ Node.js uses the Google V8 JavaScript engine, whereas nginScript is a bespoke im
   * Url:	https://www.nginx.com/blog/introduction-nginscript/
 
 ### Install
+
+The njs dynamic modules for nginx have been installed.
+To enable these modules, add the following to `/etc/nginx/nginx.conf`
+and reload nginx:
+```
+    load_module modules/ngx_http_js_module.so;
+    load_module modules/ngx_stream_js_module.so;
+```
+Please refer to the modules documentation for further details:
+* http://nginx.org/en/docs/njs/
+* http://nginx.org/en/docs/http/ngx_http_js_module.html
+* http://nginx.org/en/docs/stream/ngx_stream_js_module.html
+
 ```
 root@shipahi-VirtualBox:/etc/nginx# sudo apt-get install nginx-module-njs
 Reading package lists... Done
