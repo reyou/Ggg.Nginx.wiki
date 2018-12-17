@@ -1,7 +1,7 @@
 ### Title:	apt - Cannot remove NGINX - Ask Ubuntu
 * Url:	https://askubuntu.com/questions/457040/cannot-remove-nginx
 ```
-$ sudo apt-get remove --purge autoremove nginx*
+$ sudo apt-get --purge autoremove nginx*
 ```
 ### Logging Settings
 ```
