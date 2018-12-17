@@ -1,3 +1,6 @@
+* Title:	nginx - Fetch information from an API before sending the request upstream - Stack Overflow
+  * Url:	https://stackoverflow.com/questions/48348647/fetch-information-from-an-api-before-sending-the-request-upstream
+
 * Title:	nginx/njs: An official read-only mirror of http://hg.nginx.org/njs/ which is updated hourly.
   * Url:	https://github.com/nginx/njs
 
