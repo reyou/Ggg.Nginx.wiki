@@ -59,3 +59,66 @@ Node.js uses the Google V8 JavaScript engine, whereas nginScript is a bespoke im
 
 * Title:	Introduction to the NGINX JavaScript Module | NGINX
   * Url:	https://www.nginx.com/blog/introduction-nginscript/
+
+### Install
+```
+root@shipahi-VirtualBox:/etc/nginx# sudo apt-get install nginx-module-njs
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+The following additional packages will be installed:
+  nginx
+The following NEW packages will be installed:
+  nginx nginx-module-njs
+0 upgraded, 2 newly installed, 0 to remove and 1 not upgraded.
+Need to get 0 B/1,051 kB of archives.
+After this operation, 4,820 kB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+sh: 0: getcwd() failed: No such file or directory
+sh: 0: getcwd() failed: No such file or directory
+sh: 0: getcwd() failed: No such file or directory
+Selecting previously unselected package nginx.
+(Reading database ... 163098 files and directories currently installed.)
+Preparing to unpack .../nginx_1.15.7-1~bionic_amd64.deb ...
+----------------------------------------------------------------------
+
+Thanks for using nginx!
+
+Please find the official documentation for nginx here:
+* http://nginx.org/en/docs/
+
+Please subscribe to nginx-announce mailing list to get
+the most important news about nginx:
+* http://nginx.org/en/support.html
+
+Commercial subscriptions for nginx are available on:
+* http://nginx.com/products/
+
+----------------------------------------------------------------------
+Unpacking nginx (1.15.7-1~bionic) ...
+Selecting previously unselected package nginx-module-njs.
+Preparing to unpack .../nginx-module-njs_1.15.7.0.2.6-1~bionic_amd64.deb ...
+Unpacking nginx-module-njs (1.15.7.0.2.6-1~bionic) ...
+Processing triggers for ureadahead (0.100.0-20) ...
+Setting up nginx (1.15.7-1~bionic) ...
+Created symlink /etc/systemd/system/multi-user.target.wants/nginx.service → /lib/systemd/system/nginx.service.
+Processing triggers for systemd (237-3ubuntu10.9) ...
+Processing triggers for man-db (2.8.3-2ubuntu0.1) ...
+Setting up nginx-module-njs (1.15.7.0.2.6-1~bionic) ...
+----------------------------------------------------------------------
+
+The njs dynamic modules for nginx have been installed.
+To enable these modules, add the following to /etc/nginx/nginx.conf
+and reload nginx:
+
+    load_module modules/ngx_http_js_module.so;
+    load_module modules/ngx_stream_js_module.so;
+
+Please refer to the modules documentation for further details:
+http://nginx.org/en/docs/njs/
+http://nginx.org/en/docs/http/ngx_http_js_module.html
+http://nginx.org/en/docs/stream/ngx_stream_js_module.html
+
+----------------------------------------------------------------------
+Processing triggers for ureadahead (0.100.0-20) ...
+```
