@@ -1,8 +1,17 @@
 ### Title:	apt - Cannot remove NGINX - Ask Ubuntu
 * Url:	https://askubuntu.com/questions/457040/cannot-remove-nginx
+
+* Title:	debian - Can't uninstall or disable nginx - Unix & Linux Stack Exchange
+   * Url:	https://unix.stackexchange.com/questions/360115/cant-uninstall-or-disable-nginx
+
+```
+$ apt-cache search nginx | grep ^nginx | awk ' { print $1 } '
+```
 ```
 $ sudo apt-get --purge autoremove nginx*
+$ sudo dpkg --purge nginx-common nginx-full
 ```
+
 ### Logging Settings
 ```
 access_log /var/log/nginx/access.log;
