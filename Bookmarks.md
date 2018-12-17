@@ -1,3 +1,6 @@
+* Title:	nginx/njs: An official read-only mirror of http://hg.nginx.org/njs/ which is updated hourly.
+  * Url:	https://github.com/nginx/njs
+
 * Title:	distributions/README.md at master · nodesource/distributions
   * Url:	https://github.com/nodesource/distributions/blob/master/README.md
 
