@@ -1,3 +1,6 @@
+* Title:	sourcelair/ceryx: Dynamic reverse proxy based on NGINX OpenResty with an API
+  * Url:	https://github.com/sourcelair/ceryx
+
 * Title:	OpenResty - Dynamic Routing Based On Redis
   * Url:	http://openresty.org/en/dynamic-routing-based-on-redis.html
 
