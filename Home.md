@@ -4,8 +4,7 @@
 The second parameter determines the level of logging, and can be one of the following: `debug, info, notice, warn, error, crit, alert, or emerg`. Log levels above are listed in the order of **increasing severity**. Setting a certain log level will cause all messages of the specified and more severe log levels to be logged. For example, the default level error will cause error, crit, alert, and emerg messages to be logged. If this parameter is omitted then error is used.
 
 ```
-set $log_path  "/home/intro/logs/all-logs.log";
-error_log  $log_path info;
+error_log  /home/temp/logs.log info;
 ```
 
 ### Title:	apt - Cannot remove NGINX - Ask Ubuntu
