@@ -48,15 +48,22 @@ $ sudo ps -ax | grep nginx
 12107 pts/0    R+     0:00 grep --color=auto nginx
 ```
 ```
-$ netstat --tcp --listen --numeric-ports
+$ netstat --tcp --listen --numeric-ports -p
 
 Active Internet connections (only servers)
-Proto Recv-Q Send-Q Local Address           Foreign Address         State
-tcp        0      0 127.0.0.1:2380          0.0.0.0:*               LISTEN
-tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN
-tcp        0      0 0.0.0.0:8082            0.0.0.0:*               LISTEN
-tcp        0      0 0.0.0.0:8083            0.0.0.0:*               LISTEN
-tcp        0      0 0.0.0.0:8084            0.0.0.0:*               LISTEN
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 127.0.0.1:2380          0.0.0.0:*               LISTEN      1024/etcd       
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN      13861/nginx: worker
+tcp        0      0 0.0.0.0:8082            0.0.0.0:*               LISTEN      13262/nginx.conf
+tcp        0      0 0.0.0.0:8083            0.0.0.0:*               LISTEN      21891/test.conf 
+tcp        0      0 0.0.0.0:8084            0.0.0.0:*               LISTEN      21684/nginx.conf
+tcp        0      0 127.0.1.1:53            0.0.0.0:*               LISTEN      1260/dnsmasq    
+tcp        0      0 127.0.0.1:631           0.0.0.0:*               LISTEN      10832/cupsd     
+tcp        0      0 127.0.0.1:60922         0.0.0.0:*               LISTEN      5370/code       
+tcp        0      0 127.0.0.1:40829         0.0.0.0:*               LISTEN      2563/kubelet    
+tcp        0      0 127.0.0.1:10248         0.0.0.0:*               LISTEN      2563/kubelet    
+tcp        0      0 127.0.0.1:10249         0.0.0.0:*               LISTEN      1017/kube-proxy 
+tcp        0      0 127.0.0.1:6379          0.0.0.0:*               LISTEN      7746/redis-server 1
 ```
 ***
 To start nginx, run the executable file. Once nginx is started, it can be controlled by invoking the executable with the -s parameter. Use the following syntax:
