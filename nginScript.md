@@ -136,3 +136,383 @@ http://nginx.org/en/docs/stream/ngx_stream_js_module.html
 ----------------------------------------------------------------------
 Processing triggers for ureadahead (0.100.0-20) ...
 ```
+
+### Request.json
+```
+{
+    "variables": {
+      "type": "object",
+      "props": [
+        "getter"
+      ]
+    },
+    "subrequest": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "status": {
+      "type": "property",
+      "props": [
+        "getter",
+        "setter"
+      ]
+    },
+    "log": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "args": {
+      "type": "object",
+      "props": [
+        "getter",
+        "foreach",
+        "next"
+      ]
+    },
+    "requestBody": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "body": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "responseBody": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "response": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "sendHeader": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "finish": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "httpVersion": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "remoteAddress": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "headersOut": {
+      "type": "object",
+      "props": [
+        "getter",
+        "setter",
+        "foreach",
+        "next"
+      ]
+    },
+    "internalRedirect": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "parent": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "headers": {
+      "type": "object",
+      "props": [
+        "getter",
+        "foreach",
+        "next"
+      ]
+    },
+    "send": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "method": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "uri": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "error": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "headersIn": {
+      "type": "object",
+      "props": [
+        "getter",
+        "foreach",
+        "next"
+      ]
+    },
+    "warn": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "return": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    }
+  }
+```
+
+### Reply.json
+```
+{
+    "variables": {
+      "type": "object",
+      "props": [
+        "getter"
+      ]
+    },
+    "subrequest": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "status": {
+      "type": "property",
+      "props": [
+        "getter",
+        "setter"
+      ]
+    },
+    "log": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "args": {
+      "type": "object",
+      "props": [
+        "getter",
+        "foreach",
+        "next"
+      ]
+    },
+    "requestBody": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "body": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "responseBody": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "response": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "sendHeader": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "finish": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "httpVersion": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "remoteAddress": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "headersOut": {
+      "type": "object",
+      "props": [
+        "getter",
+        "setter",
+        "foreach",
+        "next"
+      ]
+    },
+    "internalRedirect": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "parent": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "headers": {
+      "type": "object",
+      "props": [
+        "getter",
+        "foreach",
+        "next"
+      ]
+    },
+    "send": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "method": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "uri": {
+      "type": "property",
+      "props": [
+        "getter"
+      ]
+    },
+    "error": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "headersIn": {
+      "type": "object",
+      "props": [
+        "getter",
+        "foreach",
+        "next"
+      ]
+    },
+    "warn": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "return": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    }
+  }
+```
+
+### Response.json
+```
+{
+    "headers": {
+      "type": "object",
+      "props": [
+        "getter",
+        "setter",
+        "foreach",
+        "next"
+      ]
+    },
+    "status": {
+      "type": "property",
+      "props": [
+        "getter",
+        "setter"
+      ]
+    },
+    "contentType": {
+      "type": "property",
+      "props": [
+        "getter",
+        "setter"
+      ]
+    },
+    "contentLength": {
+      "type": "property",
+      "props": [
+        "getter",
+        "setter"
+      ]
+    },
+    "sendHeader": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "send": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "finish": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    },
+    "return": {
+      "type": "method",
+      "props": [
+        "method"
+      ]
+    }
+  }
+```
