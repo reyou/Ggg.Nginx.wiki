@@ -1,3 +1,6 @@
+* Title:	OpenResty - Installation
+  * Url:	https://openresty.org/en/installation.html
+
 * Title:	openresty/lua-nginx-module: Embed the Power of Lua into NGINX HTTP servers
   * Url:	https://github.com/openresty/lua-nginx-module#installation
 
