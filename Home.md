@@ -65,6 +65,12 @@ tcp        0      0 127.0.0.1:10248         0.0.0.0:*               LISTEN      
 tcp        0      0 127.0.0.1:10249         0.0.0.0:*               LISTEN      1017/kube-proxy 
 tcp        0      0 127.0.0.1:6379          0.0.0.0:*               LISTEN      7746/redis-server 1
 ```
+```
+$ ps -Flww -p THE_PID
+
+F S UID        PID  PPID  C PRI  NI ADDR SZ WCHAN    RSS PSR STIME TTY          TIME CMD
+1 S root     13262  1973  0  80   0 - 10304 sigsus   924   1 10:49 ?        00:00:00 nginx: master process nginx -p /home/tshipahi/getting-started/intro/ -c conf/nginx.conf
+```
 ***
 To start nginx, run the executable file. Once nginx is started, it can be controlled by invoking the executable with the -s parameter. Use the following syntax:
 ```
