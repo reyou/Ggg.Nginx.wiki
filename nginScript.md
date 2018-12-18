@@ -137,6 +137,19 @@ http://nginx.org/en/docs/stream/ngx_stream_js_module.html
 Processing triggers for ureadahead (0.100.0-20) ...
 ```
 
+## njs.dump()
+
+For example you can return it as a body of the http reply:
+```
+r.error(njs.dump(r));
+r.return(200, njs.dump(r));
+```
+
+
+
+* Title:	JSON.stringify doesn't work for external objects · Issue #69 · nginx/njs
+  * Url:	https://github.com/nginx/njs/issues/69
+
 ### Request.json
 ```
 {
