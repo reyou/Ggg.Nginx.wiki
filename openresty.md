@@ -32,6 +32,15 @@ $ sudo apt-get update
 # Then you can install a package, say, openresty, like this:
 $ sudo apt-get install openresty
 ```
+```
+$ cat /root/.bashrc
+
+# Add following line:
+$ export PATH=/usr/local/openresty/nginx/sbin:$PATH
+
+# open new terminal and test
+$ nginx
+```
 
 * Title:	OpenResty - OpenResty® Linux Packages
   * Url:	https://openresty.org/en/linux-packages.html
