@@ -47,6 +47,17 @@ $ sudo ps -ax | grep nginx
 12013 ?        S      0:00 nginx: worker process
 12107 pts/0    R+     0:00 grep --color=auto nginx
 ```
+```
+$ netstat --tcp --listen --numeric-ports
+
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State
+tcp        0      0 127.0.0.1:2380          0.0.0.0:*               LISTEN
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN
+tcp        0      0 0.0.0.0:8082            0.0.0.0:*               LISTEN
+tcp        0      0 0.0.0.0:8083            0.0.0.0:*               LISTEN
+tcp        0      0 0.0.0.0:8084            0.0.0.0:*               LISTEN
+```
 ***
 To start nginx, run the executable file. Once nginx is started, it can be controlled by invoking the executable with the -s parameter. Use the following syntax:
 ```
