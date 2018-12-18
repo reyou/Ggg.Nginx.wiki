@@ -1,3 +1,6 @@
+* Title:	OpenResty - Dynamic Routing Based On Redis
+  * Url:	http://openresty.org/en/dynamic-routing-based-on-redis.html
+
 * Title:	OpenResty - Installation
   * Url:	https://openresty.org/en/installation.html
 
