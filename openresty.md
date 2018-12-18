@@ -1,3 +1,8 @@
+### nginx.conf
+
+```
+/usr/local/openresty/nginx/conf/nginx.conf
+```
 ```
 $ resty -e 'print("hello, world!")'
 ```
