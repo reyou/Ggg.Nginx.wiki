@@ -1,3 +1,19 @@
+### Web Server
+* Title:	NGINX Docs | Configuring NGINX Plus as a Web Server
+  * Url:	https://docs.nginx.com/nginx/admin-guide/web-server/web-server/
+
+If there are several servers that match the IP address and port of the request, NGINX Plus tests the request’s **Host header field** against the server_name directives in the server blocks. The parameter to **server_name** can be a **full (exact) name, a wildcard, or a regular expression**. A wildcard is a character string that includes the asterisk (*) at its beginning, end, or both; the asterisk matches any sequence of characters. NGINX Plus uses the **Perl syntax for regular expressions; precede them with the tilde (~)**. This example illustrates an exact name.
+
+```
+server {
+    listen      80;
+    server_name example.org www.example.org;
+    ...
+}
+```
+
+Examples: `*.example.org, mail.*`
+
 ### Title: error_log
 * Url:	http://nginx.org/en/docs/ngx_core_module.html#error_log
 
