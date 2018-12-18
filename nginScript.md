@@ -145,8 +145,6 @@ r.error(njs.dump(r));
 r.return(200, njs.dump(r));
 ```
 
-
-
 * Title:	JSON.stringify doesn't work for external objects · Issue #69 · nginx/njs
   * Url:	https://github.com/nginx/njs/issues/69
 
