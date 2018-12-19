@@ -1,3 +1,6 @@
+* Title:	redis-commander - npm
+  * Url:	https://www.npmjs.com/package/redis-commander
+
 * Title:	How do you properly watch and reload Nginx conf? - Stack Overflow
   * Url:	https://stackoverflow.com/questions/16817077/how-do-you-properly-watch-and-reload-nginx-conf
 
