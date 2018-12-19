@@ -1,3 +1,6 @@
+* Title:	How do you properly watch and reload Nginx conf? - Stack Overflow
+  * Url:	https://stackoverflow.com/questions/16817077/how-do-you-properly-watch-and-reload-nginx-conf
+
 * Title:	sourcelair/ceryx: Dynamic reverse proxy based on NGINX OpenResty with an API
   * Url:	https://github.com/sourcelair/ceryx
 
