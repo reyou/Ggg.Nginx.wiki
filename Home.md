@@ -1,3 +1,11 @@
+### Location Modifiers
+
+![](https://i.imgur.com/3sxXSpe.png)
+
+### Request Flow
+
+![](https://i.imgur.com/w2uuWr4.png)
+
 ### Web Server
 * Title:	NGINX Docs | Configuring NGINX Plus as a Web Server
   * Url:	https://docs.nginx.com/nginx/admin-guide/web-server/web-server/
