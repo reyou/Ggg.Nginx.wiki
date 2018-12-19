@@ -19,6 +19,26 @@ returns a **permanent redirect** with the 301 code.
 
 #### Example:
 
+Example:
+```
+server {
+    ...
+    rewrite ^(/download/.*)/media/(.*)\..*$ $1/mp3/$2.mp3 last;
+    rewrite ^(/download/.*)/audio/(.*)\..*$ $1/mp3/$2.ra  last;
+    return  403;
+    ...
+}
+```
+But if these directives are put inside the “/download/” location, the last flag **should be replaced by break**, or **otherwise nginx will make 10 cycles and return the 500 error**:
+
+```
+location /download/ {
+    rewrite ^(/download/.*)/media/(.*)\..*$ $1/mp3/$2.mp3 break;
+    rewrite ^(/download/.*)/audio/(.*)\..*$ $1/mp3/$2.ra  break;
+    return  403;
+}
+```
+
 ![](https://i.imgur.com/13dSNWR.png)
 
 ### Location Modifiers
