@@ -1,3 +1,26 @@
+### Rewriting HTTP Responses
+* https://docs.nginx.com/nginx/admin-guide/web-server/web-server/#rewriting-http-responses
+* http://nginx.org/en/docs/http/ngx_http_rewrite_module.html?&_ga=2.169578793.967948214.1545061304-906192513.1544827660#rewrite
+```
+rewrite regex replacement [flag];
+```
+If a replacement string starts with “http://”, “https://”, or “$scheme”, the processing stops and the redirect is returned to a client.
+
+An optional flag parameter can be one of:
+
+#### last
+stops processing the current set of **ngx_http_rewrite_module** directives and **starts a search for a new location** matching the changed URI;
+#### break
+stops processing the current set of ngx_http_rewrite_module directives as with the break directive;
+#### redirect
+returns a temporary redirect with the **302 code**; used if a replacement string does not start with “http://”, “https://”, or “$scheme”;
+#### permanent
+returns a **permanent redirect** with the 301 code.
+
+#### Example:
+
+![](https://i.imgur.com/13dSNWR.png)
+
 ### Location Modifiers
 
 ![](https://i.imgur.com/3sxXSpe.png)
