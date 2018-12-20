@@ -36,7 +36,7 @@ $ sudo apt-get install openresty
 $ cat /root/.bashrc
 
 # Add following line:
-$ export PATH=/usr/local/openresty/nginx/sbin:$PATH
+$ export PATH=$PATH:/usr/local/openresty/nginx/sbin
 
 # open new terminal and test
 $ nginx
