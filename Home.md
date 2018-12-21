@@ -1,3 +1,17 @@
+### strace
+* https://explainshell.com/explain/1/strace
+
+```
+$ strace - trace system calls and signals
+```
+
+![](https://i.imgur.com/mEPfxat.png)
+
+### HttpRequest Processing
+
+![](https://i.imgur.com/4LHRlJh.png)
+
+***
 ### Rewriting HTTP Responses
 * https://docs.nginx.com/nginx/admin-guide/web-server/web-server/#rewriting-http-responses
 * http://nginx.org/en/docs/http/ngx_http_rewrite_module.html?&_ga=2.169578793.967948214.1545061304-906192513.1544827660#rewrite
