@@ -1,3 +1,6 @@
+* Title:	GoAccess - Visual Web Log Analyzer
+  * Url:	https://goaccess.io/
+
 * Title:	redis-commander - npm
   * Url:	https://www.npmjs.com/package/redis-commander
 
