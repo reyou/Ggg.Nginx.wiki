@@ -1,3 +1,6 @@
+* Title:	lebinh/ngxtop: Real-time metrics for nginx server
+  * Url:	https://github.com/lebinh/ngxtop
+
 * Title:	GoAccess - Visual Web Log Analyzer
   * Url:	https://goaccess.io/
 
