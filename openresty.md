@@ -1,3 +1,8 @@
+* Title:	Directives - OpenResty Reference
+  * Url:	https://openresty-reference.readthedocs.io/en/latest/Directives/
+
+![](https://cloud.githubusercontent.com/assets/2137369/15272097/77d1c09e-1a37-11e6-97ef-d9767035fc3e.png)
+
 ### nginx.conf
 
 ```
