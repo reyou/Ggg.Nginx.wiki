@@ -1,3 +1,6 @@
+* Title:	Lapis - A web framework for Lua or MoonScript powered by OpenResty
+  * Url:	http://leafo.net/lapis/
+
 * Title:	lebinh/ngxtop: Real-time metrics for nginx server
   * Url:	https://github.com/lebinh/ngxtop
 
