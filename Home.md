@@ -123,6 +123,7 @@ A signal may also be sent to nginx processes with the help of Unix tools such as
 
 For example, if the master process ID is 1628, to send the QUIT signal resulting in nginx’s graceful shutdown, execute:
 ```
+$ netstat -lnp | grep 1025
 $ kill -s QUIT 1628
 ```
 For getting the list of all running nginx processes, the ps utility may be used, for example, in the following way:
